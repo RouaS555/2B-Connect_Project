@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="catalogue.xsd">
+<produit ID="2B-1003" disponible="oui">
+        <nom>Casque Bluetooth</nom>
+        <prix>150</prix>
+        <quantite>200</quantite>
+        <categorie>Services</categorie>
+    </produit>
+</catalogue>

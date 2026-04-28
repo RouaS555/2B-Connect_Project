@@ -1,0 +1,59 @@
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+
+  <xsd:simpleType name="TypPrix">
+    <xsd:restriction base="xsd:decimal">
+      <xsd:minExclusive value="0"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+  <xsd:simpleType name="TypStock">
+    <xsd:restriction base="xsd:integer">
+      <xsd:minInclusive value="0"/>
+      <xsd:maxInclusive value="999"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+  <xsd:simpleType name="TypID">
+    <xsd:restriction base="xsd:string">
+      <xsd:pattern value="2B-[0-9]{4}"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+  <xsd:simpleType name="TypCategorie">
+    <xsd:restriction base="xsd:string">
+      <xsd:enumeration value="Artisanat"/>
+      <xsd:enumeration value="Alimentaire"/>
+      <xsd:enumeration value="Services"/>
+      <xsd:enumeration value="Mode"/>
+    </xsd:restriction>
+  </xsd:simpleType>
+
+ <xsd:element name="catalogue">
+    <xsd:complexType>
+      <xsd:sequence>
+        <xsd:element name="produit" minOccurs="2" maxOccurs="unbounded">
+          <xsd:complexType>
+            <xsd:sequence>
+              <xsd:element name="nom" type="xsd:string"/>
+              <xsd:element name="description" type="xsd:string" minOccurs="0"/>
+              <xsd:element name="prix" type="TypPrix"/>
+              <xsd:element name="quantite" type="TypStock"/>
+              <xsd:element name="categorie" type="TypCategorie" maxOccurs="unbounded"/>
+            </xsd:sequence>
+           
+            <xsd:attribute name="ID" type="TypID" use="required"/>
+            <xsd:attribute name="disponible" use="required">
+              <xsd:simpleType>
+                <xsd:restriction base="xsd:string">
+                  <xsd:enumeration value="oui"/>
+                  <xsd:enumeration value="non"/>
+                </xsd:restriction>
+              </xsd:simpleType>
+            </xsd:attribute>
+          </xsd:complexType>
+        </xsd:element>
+      </xsd:sequence>
+    </xsd:complexType>
+  </xsd:element>
+
+</xsd:schema>

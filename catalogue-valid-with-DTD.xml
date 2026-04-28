@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE catalogue SYSTEM "catalogue.dtd">
+ 
+<catalogue>
+    <produit id="P001" disponible="oui">
+        <nom>MacBook Air M2</nom>
+        <description>Ordinateur portable ultra-fin avec puce Apple M2, 8 Go de RAM et 256 Go de SSD.</description>
+        <prix>1199.00</prix>
+        <quantite>15</quantite>
+        <categorie>Ordinateurs</categorie>
+        <categorie>Portables</categorie>
+    </produit>
+    
+    <produit id="P002" disponible="oui">
+        <nom>Écran Dell UltraSharp U2723QE</nom>
+        <description>Moniteur 27 pouces 4K avec technologie IPS Black et hub USB-C.</description>
+        <prix>580.50</prix>
+        <quantite>8</quantite>
+        <categorie>Périphériques</categorie>
+        <categorie>Moniteurs</categorie>
+    </produit>
+    
+    <produit id="P003" disponible="non">
+        <nom>Clavier Logitech MX Keys</nom>
+        <description>Clavier sans fil rétroéclairé pour une frappe fluide et précise.</description>
+        <prix>109.99</prix>
+        <quantite>0</quantite>
+        <categorie>Accessoires</categorie>
+        <categorie>Bureautique</categorie>
+    </produit>
+</catalogue>
